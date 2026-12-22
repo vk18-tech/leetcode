@@ -36,6 +36,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/vk18-tech/leetcode/tree/master/0049-group-anagrams) |
 | [0073-set-matrix-zeroes](https://github.com/vk18-tech/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0169-majority-element](https://github.com/vk18-tech/leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/vk18-tech/leetcode/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -65,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0049-group-anagrams](https://github.com/vk18-tech/leetcode/tree/master/0049-group-anagrams) |
+| [0242-valid-anagram](https://github.com/vk18-tech/leetcode/tree/master/0242-valid-anagram) |
 | [0921-minimum-add-to-make-parentheses-valid](https://github.com/vk18-tech/leetcode/tree/master/0921-minimum-add-to-make-parentheses-valid) |
 ## Sorting
 |  |
@@ -72,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/vk18-tech/leetcode/tree/master/0049-group-anagrams) |
 | [0075-sort-colors](https://github.com/vk18-tech/leetcode/tree/master/0075-sort-colors) |
 | [0169-majority-element](https://github.com/vk18-tech/leetcode/tree/master/0169-majority-element) |
+| [0242-valid-anagram](https://github.com/vk18-tech/leetcode/tree/master/0242-valid-anagram) |
 ## Math
 |  |
 | ------- |
