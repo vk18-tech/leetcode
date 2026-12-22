@@ -9,6 +9,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0001-two-sum](https://github.com/vk18-tech/leetcode/tree/master/0001-two-sum) |
 | [0035-search-insert-position](https://github.com/vk18-tech/leetcode/tree/master/0035-search-insert-position) |
 | [0039-combination-sum](https://github.com/vk18-tech/leetcode/tree/master/0039-combination-sum) |
+| [0048-rotate-image](https://github.com/vk18-tech/leetcode/tree/master/0048-rotate-image) |
 | [0049-group-anagrams](https://github.com/vk18-tech/leetcode/tree/master/0049-group-anagrams) |
 | [0054-spiral-matrix](https://github.com/vk18-tech/leetcode/tree/master/0054-spiral-matrix) |
 | [0066-plus-one](https://github.com/vk18-tech/leetcode/tree/master/0066-plus-one) |
@@ -79,10 +80,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/vk18-tech/leetcode/tree/master/0009-palindrome-number) |
+| [0048-rotate-image](https://github.com/vk18-tech/leetcode/tree/master/0048-rotate-image) |
 | [0066-plus-one](https://github.com/vk18-tech/leetcode/tree/master/0066-plus-one) |
 ## Matrix
 |  |
 | ------- |
+| [0048-rotate-image](https://github.com/vk18-tech/leetcode/tree/master/0048-rotate-image) |
 | [0054-spiral-matrix](https://github.com/vk18-tech/leetcode/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/vk18-tech/leetcode/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/vk18-tech/leetcode/tree/master/0074-search-a-2d-matrix) |
